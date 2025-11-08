@@ -1,0 +1,18 @@
+# Terminal Word Quest - Python Dependencies
+# This project uses only Python standard library modules
+# No external dependencies required!
+
+# Python 3.7+ required for:
+# - typing module features
+# - f-strings
+# - dataclasses (if used in future)
+
+# Standard library modules used:
+# - sqlite3 (database)
+# - os (file operations)
+# - sys (system operations)
+# - time (timing)
+# - random (word selection)
+# - datetime (timestamps)
+# - enum (enumerations)
+# - typing (type hints)
